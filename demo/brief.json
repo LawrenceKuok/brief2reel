@@ -1,0 +1,29 @@
+{
+  "title": "brief2reel demo",
+  "size": [1080, 1920],
+  "fps": 30,
+  "transition": 0.5,
+  "voice": "Samantha",
+  "music": null,
+  "theme": {
+    "bg_top": "#0a0603",
+    "bg_bottom": "#1c1209",
+    "accent": "#e0b455",
+    "text": "#f8f0e0"
+  },
+  "beats": [
+    { "type": "title",    "duration": 3.2, "eyebrow": "brief2reel", "line": "A reel from a text file.",
+      "vo": "This entire video was built from a single JSON file." },
+    { "type": "abstract", "duration": 3.4, "seed": 3, "eyebrow": "One brief",
+      "line": "Footage, cards, voiceover and music, all assembled automatically.",
+      "vo": "Footage, title cards, voiceover and music, assembled automatically." },
+    { "type": "abstract", "duration": 3.4, "seed": 8, "eyebrow": "No paid APIs",
+      "line": "Narration from your OS text-to-speech. Bring your own stock.",
+      "vo": "Narration comes from your operating system. No paid services required." },
+    { "type": "text",     "duration": 3.2, "eyebrow": "Pure Python + ffmpeg",
+      "line": "Crossfades, ducking, faststart · handled for you.",
+      "vo": "Crossfades, audio ducking, and web-ready encoding, all handled." },
+    { "type": "endcard",  "duration": 3.4, "line": "brief2reel",
+      "sub": "github.com/LawrenceKuok/brief2reel", "vo": "brief to reel. On GitHub." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "size": [1080, 1920], "fps": 30, "transition": 0.5,
+  "voice": "Samantha", "music": "assets/bed.mp3",
+  "theme": { "bg_top": "#07080d", "bg_bottom": "#141a2b", "accent": "#6ea8ff", "text": "#f4f7ff" },
+  "beats": [
+    { "type": "title",  "duration": 3.0, "eyebrow": "Introducing", "line": "Your product, in one line.",
+      "vo": "Meet the app that does the thing." },
+    { "type": "video",  "duration": 3.5, "src": "assets/hero.mp4", "in": 1.0, "caption": "See it in action",
+      "vo": "Here's how it works." },
+    { "type": "image",  "duration": 3.0, "src": "assets/screen.png", "caption": "Beautiful by default",
+      "vo": "Thoughtfully designed, top to bottom." },
+    { "type": "text",   "duration": 2.8, "line": "Free to try.", "vo": "Free to start today." },
+    { "type": "endcard","duration": 3.2, "logo": "assets/logo.png", "line": "YourApp",
+      "sub": "Download on the App Store", "vo": "Your app. Download today." }
+  ]
+}
